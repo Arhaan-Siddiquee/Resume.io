@@ -1,0 +1,53 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\heading}[1]{\par\bigskip{\large\scshape #1}\par\smallskip\hrule\medskip}
+\newcommand{\role}[2]{\textbf{#1}\hfill #2\par}
+
+\begin{document}
+\begin{center}
+  {\Huge\scshape Alex Morgan}\\[7pt]
+  Austin, TX \quad $|$ \quad \href{mailto:alex@example.com}{alex@example.com}
+  \quad $|$ \quad \href{https://example.com}{alexmorgan.dev}
+\end{center}
+
+\heading{Education}
+\role{University of Texas at Austin}{2019 -- 2023}
+\textit{B.S. in Computer Science} \hfill Austin, TX\\[4pt]
+Coursework: Operating Systems, Distributed Systems, Databases, Algorithms
+
+\heading{Experience}
+\role{Software Engineer}{June 2023 -- Present}
+\textit{Northline Labs} \hfill Austin, TX
+\begin{itemize}
+  \item Built a Go service that processes 1.2 million shipment updates per day.
+  \item Reduced median search latency from 420 ms to 160 ms by adding composite indexes and caching common queries.
+  \item Introduced integration tests for 18 endpoints, catching regressions before release.
+\end{itemize}
+
+\role{Engineering Intern}{May -- August 2022}
+\textit{Cedar Analytics} \hfill Remote
+\begin{itemize}
+  \item Designed a dashboard in React for 25 analysts to track data quality.
+  \item Automated weekly reports with Python, saving six hours of manual work per week.
+\end{itemize}
+
+\heading{Projects}
+\role{Trailhead \normalfont $|$ \textit{TypeScript, Node.js, PostgreSQL}}{2024}
+\begin{itemize}
+  \item Created an offline route planner with elevation profiles and downloadable maps.
+  \item Implemented incremental sync to keep trip data available on slow connections.
+\end{itemize}
+
+\role{Logbook \normalfont $|$ \textit{Go, SQLite}}{2023}
+\begin{itemize}
+  \item Published a command-line tool for searching application logs across local files.
+\end{itemize}
+
+\heading{Technical Skills}
+\textbf{Languages:} Go, Python, Java, TypeScript, SQL\\[4pt]
+\textbf{Frameworks:} React, Node.js, FastAPI\\[4pt]
+\textbf{Tools:} Docker, Git, PostgreSQL, Linux, AWS
+\end{document}

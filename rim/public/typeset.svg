@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 390" fill="none">
+ <defs>
+  <pattern id="dot" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#aba491" opacity=".55"/></pattern>
+  <g id="star" fill="#201f1c"><path d="M0-18Q1-1 15 0 1 1 0 18-1 1-15 0-1-1 0-18"/></g>
+  <g id="lines" stroke="#bfbab2" stroke-width="3" stroke-linecap="round"><path d="M0 0h158M0 10h141M0 20h154M0 30h85"/></g>
+ </defs>
+ <rect x="10" y="20" width="560" height="350" rx="90" fill="url(#dot)"/>
+ <path d="M49 291C-20 172 213 44 380 49s241 151 90 236S100 380 49 291Z" stroke="#827869" stroke-dasharray="5 6" stroke-width="1.5"/>
+ <g transform="rotate(-9 189 186)">
+  <rect x="70" y="64" width="244" height="239" rx="15" fill="#f45c32" stroke="#24221f" stroke-width="2"/>
+  <rect x="63" y="56" width="245" height="239" rx="15" fill="#282826" stroke="#22211e" stroke-width="2"/>
+  <path d="M64 91H306" stroke="#605d55"/>
+  <circle cx="84" cy="74" r="4" fill="#fc6b44"/><circle cx="98" cy="74" r="4" fill="#f7cb73"/><circle cx="112" cy="74" r="4" fill="#acd2b6"/>
+  <g font-family="monospace" font-size="13" fill="#fff7e7">
+   <text x="145" y="78" font-size="11" fill="#ddd9d1">resume.tex</text>
+   <text x="82" y="121"><tspan fill="#ff986f">\documentclass</tspan>{article}</text>
+   <text x="82" y="145"><tspan fill="#ff986f">\begin</tspan>{document}</text>
+   <text x="82" y="184"><tspan fill="#b7d8f9">\section</tspan>{Education}</text>
+   <text x="82" y="207"><tspan fill="#b7d8f9">\section</tspan>{Experience}</text>
+   <text x="82" y="230"><tspan fill="#b7d8f9">\section</tspan>{Skills}</text>
+   <text x="82" y="270"><tspan fill="#ff986f">\end</tspan>{document}</text>
+  </g>
+ </g>
+ <g transform="rotate(10 390 203)" stroke="#24221f" stroke-width="2" stroke-linejoin="round">
+  <path d="M287 70H465L501 106V356H287Z" fill="#24221f"/>
+  <path d="M280 64H458L494 100V350H280Z" fill="#fff"/>
+  <path d="M458 64V100H494Z" fill="#f9d4bd"/>
+  <text x="305" y="115" font-family="Georgia,serif" font-size="23" fill="#282826" font-weight="bold" stroke="none">Alex Morgan</text>
+  <path d="M306 129h79M397 129h55" stroke="#8d887e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M305 145h162" stroke-width="1.3"/>
+  <path d="M307 165h49M307 226h56M307 294h33" stroke="#f15a32" stroke-width="5" stroke-linecap="round"/>
+  <use href="#lines" x="307" y="177"/><use href="#lines" x="307" y="239"/>
+  <path d="M307 307h150M307 317h113" stroke="#bfbab2" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g transform="rotate(-8 271 211)">
+  <circle cx="273" cy="215" r="34" fill="#252523"/>
+  <circle cx="271" cy="211" r="34" fill="#f65d33" stroke="#24221f" stroke-width="2"/>
+  <path d="M255 211h31m-12-12 12 12-12 12" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <use href="#star" transform="translate(54 45) scale(1.12)"/><use href="#star" transform="translate(82 28) scale(.53)"/>
+ <use href="#star" transform="translate(525 292) scale(1.15)"/><use href="#star" transform="translate(545 268) scale(.58)"/>
+ <path d="M518 82l15-23m-7 34 26-9M503 75l1-23" stroke="#ef542b" stroke-width="4" stroke-linecap="round"/>
+ <path d="M188 330q20 25 60 20m-14-9 15 9-12 12" stroke="#24221f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

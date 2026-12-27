@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{2357A1}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\heading}[1]{\par\bigskip\bigskip{\color{accent}\large\bfseries #1}\par\medskip}
+\newcommand{\job}[2]{{\large\textbf{#1}}\hfill #2\par\smallskip}
+
+\begin{document}
+{\color{accent}\Huge\bfseries Sofia Chen}\par\medskip
+{\Large Product Designer}\par\medskip
+London, UK \quad / \quad \href{mailto:sofia@example.com}{sofia@example.com}
+\quad / \quad \href{https://example.com}{Portfolio}\par\bigskip
+{\color{accent}\hrule height 1.5pt}
+
+\heading{Profile}
+Product designer with five years of experience making complex financial tools easier to use. I work across research, interaction design and design systems.
+
+\heading{Experience}
+\job{Senior Product Designer, Fieldwork}{2023 -- Present}
+\begin{itemize}
+  \item Redesigned the account opening flow with a team of four engineers, reducing abandonment by 22\%.
+  \item Led usability studies with 36 small business owners to uncover friction in invoicing and payments.
+  \item Built a shared component library for three product teams and documented accessible interaction patterns.
+\end{itemize}
+\bigskip
+\job{Product Designer, Common Studio}{2020 -- 2023}
+\begin{itemize}
+  \item Shipped mobile and desktop reporting tools used by 12,000 customers.
+  \item Prototyped and tested a new navigation system that reduced time to find a transaction by 30\%.
+\end{itemize}
+
+\heading{Selected project}
+\job{Open Access Map}{2022}
+Designed a community directory of wheelchair-accessible venues. Worked with local volunteers to verify 140 listings before launch.
+
+\heading{Education}
+\job{BA Interaction Design}{2017 -- 2020}
+University of the Arts London
+
+\heading{Skills}
+Figma, prototyping, design systems, user interviews, accessibility, HTML and CSS
+\end{document}
