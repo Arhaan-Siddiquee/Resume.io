@@ -38,27 +38,6 @@ It can read text-based PDFs up to 10 MB and 30 pages. Scanned PDFs need OCR firs
 - Import accepts one UTF-8 `.tex` or `.txt` file up to 1 MB. Multi-file LaTeX projects, local images, and custom classes need a separate TeX setup.
 - If a build fails, the last working preview is kept. Fix the source and compile again before downloading the PDF.
 
-## Run it locally
-
-You'll need **Node.js 22.13 or later** and npm.
-
-```sh
-git clone https://github.com/Arhaan-Siddiquee/Resume.io.git
-cd Resume.io/rim
-npm ci
-npm run dev
-```
-
-To check the project or create a production build:
-
-```sh
-npm test
-npm run lint
-npm run build
-```
-
-The production files are written to `dist/`. For Vercel, use `rim/` as the project root and serve the app from the root of the deployed domain.
-
 ## Built with
 
 React, Vite, CodeMirror, the Siglum LaTeX engine, and PDF.js.
